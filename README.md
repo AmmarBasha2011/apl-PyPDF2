@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة PyPDF2 للغة APL
 
 قراءة PDF القديمة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `PyPDF2`.
